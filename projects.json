@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P001",
+    "title": "AI Resume Screener",
+    "description": "Build a model to score resumes against job descriptions.",
+    "important": true,
+    "enabled": true,
+    "slots": 5
+  },
+  {
+    "id": "P002",
+    "title": "Chatbot for Campus Queries",
+    "description": "Create a chatbot that answers student queries using RAG.",
+    "important": false,
+    "enabled": true,
+    "slots": 3
+  },
+  {
+    "id": "P003",
+    "title": "HR Dashboard with Power BI",
+    "description": "Design an interactive HR analytics dashboard.",
+    "important": false,
+    "enabled": false,
+    "slots": 4
+  }
+]
